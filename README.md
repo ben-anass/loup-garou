@@ -153,9 +153,3 @@ npm run test:e2e -- fullGame   # une seule suite (fullGame, protocol ou bigGame)
 ```
 
 Les tests navigateur ont besoin de Playwright, à installer une seule fois :
-
-```bash
-npm i -D playwright
-npx playwright install chromium
-```
-
