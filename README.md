@@ -144,12 +144,3 @@ flowchart LR
 
 Le détail de chaque événement (émetteur, payload, validation, destinataires, cas d'erreur) est dans [`docs/EVENTS.md`](docs/EVENTS.md).
 
-## Tests
-
-```bash
-npm test                  # 13 tests des règles, aucune installation nécessaire
-npm run test:e2e          # tests navigateur : démarre ses propres serveurs, puis les arrête
-npm run test:e2e -- fullGame   # une seule suite (fullGame, protocol ou bigGame)
-```
-
-Les tests navigateur ont besoin de Playwright, à installer une seule fois :
