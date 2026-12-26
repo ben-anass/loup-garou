@@ -144,3 +144,46 @@ flowchart LR
 
 Le détail de chaque événement (émetteur, payload, validation, destinataires, cas d'erreur) est dans [`docs/EVENTS.md`](docs/EVENTS.md).
 
+## Tests
+
+```bash
+npm test                  # 13 tests des règles, aucune installation nécessaire
+npm run test:e2e          # tests navigateur : démarre ses propres serveurs, puis les arrête
+npm run test:e2e -- fullGame   # une seule suite (fullGame, protocol ou bigGame)
+```
+
+Les tests navigateur ont besoin de Playwright, à installer une seule fois :
+
+```bash
+npm i -D playwright
+npx playwright install chromium
+```
+
+| Suite | Ce qu'elle vérifie |
+| --- | --- |
+| `tests/engine.test.js` | règles : distribution des rôles, attaque des loups, protection du Docteur, enquête, vote et égalité, victoire, droits du chat, aucune fuite d'information |
+| `tests/e2e/fullGame.mjs` | partie complète avec 5 navigateurs (dont un écran de téléphone) : nom en double refusé, HTML affiché comme texte, chat des loups privé, enquête privée, rechargement sans perte de rôle, mort muet, vote, victoire, retour au salon |
+| `tests/e2e/protocol.mjs` | 22 requêtes invalides ou dans le mauvais ordre, toutes refusées proprement |
+| `tests/e2e/bigGame.mjs` | partie à 22 joueurs (1 navigateur + 21 bots) jusqu'à la victoire |
+
+### Dans VS Code
+
+- **Terminal** (`` Ctrl+` ``) : tape `npm test` ou `npm run test:e2e`. Ces commandes marchent aussi sous Windows (PowerShell).
+- **Tâches** : `Ctrl+Shift+P` → « Tasks: Run Test Task » → choisis la tâche (fichier `.vscode/tasks.json`).
+- **Débogage** : onglet Exécuter et déboguer (`Ctrl+Shift+D`) → « Lancer le serveur (debug) » ou « Tests des règles (debug) », puis `F5`. Les points d'arrêt fonctionnent dans `server/*.js`.
+- **Panneau Tests (fiole)** : installe l'extension « Node.js Test Runner » (connor4312.nodejs-testing) pour voir et lancer chaque test de `engine.test.js` un par un.
+
+Variables d'environnement sous Windows PowerShell (pour lancer le serveur à la main) :
+
+```powershell
+$env:MIN_PLAYERS="3"; npm start
+```
+
+## Corrigé par rapport au starter
+
+- Le jeu suit maintenant les règles du Loup-Garou (Loups-Garous, Détective, Docteur, Villageois). Les rôles propres à la Mafia du starter (Parrain, Espion, Garde du corps, kidnapping) ont été retirés.
+- Une déconnexion ou un joueur inactif bloquait la partie pour toujours. Maintenant il y a des chronos, et les absents ne sont pas attendus.
+- Rafraîchir la page faisait perdre sa place. Maintenant la session est reprise, et l'hôte garde son rôle d'hôte.
+- Les membres de l'équipe secrète ne se connaissaient pas ; il n'y avait ni écran de jeu, ni vote, ni chat.
+
+
