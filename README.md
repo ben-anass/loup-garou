@@ -159,12 +159,3 @@ npm i -D playwright
 npx playwright install chromium
 ```
 
-| Suite | Ce qu'elle vérifie |
-| --- | --- |
-| `tests/engine.test.js` | règles : distribution des rôles, attaque des loups, protection du Docteur, enquête, vote et égalité, victoire, droits du chat, aucune fuite d'information |
-| `tests/e2e/fullGame.mjs` | partie complète avec 5 navigateurs (dont un écran de téléphone) : nom en double refusé, HTML affiché comme texte, chat des loups privé, enquête privée, rechargement sans perte de rôle, mort muet, vote, victoire, retour au salon |
-| `tests/e2e/protocol.mjs` | 22 requêtes invalides ou dans le mauvais ordre, toutes refusées proprement |
-| `tests/e2e/bigGame.mjs` | partie à 22 joueurs (1 navigateur + 21 bots) jusqu'à la victoire |
-
-### Dans VS Code
-
