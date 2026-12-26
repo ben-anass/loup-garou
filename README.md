@@ -181,7 +181,3 @@ $env:MIN_PLAYERS="3"; npm start
 
 ## Corrigé par rapport au starter
 
-- Le jeu suit maintenant les règles du Loup-Garou (Loups-Garous, Détective, Docteur, Villageois). Les rôles propres à la Mafia du starter (Parrain, Espion, Garde du corps, kidnapping) ont été retirés.
-- Une déconnexion ou un joueur inactif bloquait la partie pour toujours. Maintenant il y a des chronos, et les absents ne sont pas attendus.
-- Rafraîchir la page faisait perdre sa place. Maintenant la session est reprise, et l'hôte garde son rôle d'hôte.
-- Les membres de l'équipe secrète ne se connaissaient pas ; il n'y avait ni écran de jeu, ni vote, ni chat.
