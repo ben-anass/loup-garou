@@ -175,5 +175,3 @@ npx playwright install chromium
 
 Variables d'environnement sous Windows PowerShell (pour lancer le serveur à la main) :
 
-```powershell
-$env:MIN_PLAYERS="3"; npm start
