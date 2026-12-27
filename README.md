@@ -177,7 +177,3 @@ Variables d'environnement sous Windows PowerShell (pour lancer le serveur à la 
 
 ```powershell
 $env:MIN_PLAYERS="3"; npm start
-```
-
-## Corrigé par rapport au starter
-
