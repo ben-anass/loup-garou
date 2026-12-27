@@ -172,6 +172,3 @@ npx playwright install chromium
 - **Tâches** : `Ctrl+Shift+P` → « Tasks: Run Test Task » → choisis la tâche (fichier `.vscode/tasks.json`).
 - **Débogage** : onglet Exécuter et déboguer (`Ctrl+Shift+D`) → « Lancer le serveur (debug) » ou « Tests des règles (debug) », puis `F5`. Les points d'arrêt fonctionnent dans `server/*.js`.
 - **Panneau Tests (fiole)** : installe l'extension « Node.js Test Runner » (connor4312.nodejs-testing) pour voir et lancer chaque test de `engine.test.js` un par un.
-
-Variables d'environnement sous Windows PowerShell (pour lancer le serveur à la main) :
-
