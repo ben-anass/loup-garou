@@ -98,7 +98,6 @@ public/
   js/state/store.js       miroir local de l'état envoyé par le serveur
   js/state/session.js     identifiant de session de l'onglet
   js/api.js               toutes les actions envoyées au serveur
-  js/router.js            choix de l'écran sans recharger la page
 tests/
   engine.test.js          tests unitaires des règles (npm test)
   e2e/fullGame.mjs        partie complète avec 5 navigateurs
