@@ -100,7 +100,6 @@ public/
   js/api.js               toutes les actions envoyées au serveur
   js/router.js            choix de l'écran sans recharger la page
   js/ui/                  dom.js (création d'éléments sûre), components.js, chatPanel.js
-  js/screens/             home.js, lobby.js, game.js, end.js
 tests/
   engine.test.js          tests unitaires des règles (npm test)
   e2e/fullGame.mjs        partie complète avec 5 navigateurs
