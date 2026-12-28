@@ -97,7 +97,6 @@ public/
   js/net/socket.js        gestion de la connexion WebSocket (request/on)
   js/state/store.js       miroir local de l'état envoyé par le serveur
   js/state/session.js     identifiant de session de l'onglet
-  js/api.js               toutes les actions envoyées au serveur
 tests/
   engine.test.js          tests unitaires des règles (npm test)
   e2e/fullGame.mjs        partie complète avec 5 navigateurs
