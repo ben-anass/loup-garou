@@ -93,7 +93,6 @@ server/
 public/
   index.html              coquille de la SPA
   css/app.css             Tailwind compilé (source : styles/input.css)
-  js/main.js              démarrage : connexion, store, routeur
 tests/
   engine.test.js          tests unitaires des règles (npm test)
   e2e/fullGame.mjs        partie complète avec 5 navigateurs
