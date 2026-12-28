@@ -93,7 +93,17 @@ server/
 public/
   index.html              coquille de la SPA
   css/app.css             Tailwind compilé (source : styles/input.css)
+  js/main.js              démarrage : connexion, store, routeur
+  js/net/socket.js        gestion de la connexion WebSocket (request/on)
+  js/state/store.js       miroir local de l'état envoyé par le serveur
+  js/state/session.js     identifiant de session de l'onglet
+  js/api.js               toutes les actions envoyées au serveur
+  js/router.js            choix de l'écran sans recharger la page
+  js/ui/                  dom.js (création d'éléments sûre), components.js, chatPanel.js
+  js/screens/             home.js, lobby.js, game.js, end.js
 tests/
+  engine.test.js          tests unitaires des règles (npm test)
+  e2e/fullGame.mjs        partie complète avec 5 navigateurs
   e2e/protocol.mjs        données invalides et événements dans le désordre
   e2e/bigGame.mjs         partie à 22 joueurs (1 navigateur + 21 bots)
 docs/EVENTS.md            contrat d'événements et règles du chat
@@ -156,9 +166,13 @@ npx playwright install chromium
 | `tests/e2e/protocol.mjs` | 22 requêtes invalides ou dans le mauvais ordre, toutes refusées proprement |
 | `tests/e2e/bigGame.mjs` | partie à 22 joueurs (1 navigateur + 21 bots) jusqu'à la victoire |
 
-### Dans VS Code
+### Dans VS Code 
+
 
 - **Terminal** (`` Ctrl+` ``) : tape `npm test` ou `npm run test:e2e`. Ces commandes marchent aussi sous Windows (PowerShell).
 - **Tâches** : `Ctrl+Shift+P` → « Tasks: Run Test Task » → choisis la tâche (fichier `.vscode/tasks.json`).
 - **Débogage** : onglet Exécuter et déboguer (`Ctrl+Shift+D`) → « Lancer le serveur (debug) » ou « Tests des règles (debug) », puis `F5`. Les points d'arrêt fonctionnent dans `server/*.js`.
 - **Panneau Tests (fiole)** : installe l'extension « Node.js Test Runner » (connor4312.nodejs-testing) pour voir et lancer chaque test de `engine.test.js` un par un.
+
+
+
