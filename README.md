@@ -95,7 +95,6 @@ public/
   css/app.css             Tailwind compilé (source : styles/input.css)
   js/main.js              démarrage : connexion, store, routeur
   js/net/socket.js        gestion de la connexion WebSocket (request/on)
-  js/state/store.js       miroir local de l'état envoyé par le serveur
 tests/
   engine.test.js          tests unitaires des règles (npm test)
   e2e/fullGame.mjs        partie complète avec 5 navigateurs
