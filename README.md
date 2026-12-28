@@ -94,7 +94,6 @@ public/
   index.html              coquille de la SPA
   css/app.css             Tailwind compilé (source : styles/input.css)
 tests/
-  e2e/fullGame.mjs        partie complète avec 5 navigateurs
   e2e/protocol.mjs        données invalides et événements dans le désordre
   e2e/bigGame.mjs         partie à 22 joueurs (1 navigateur + 21 bots)
 docs/EVENTS.md            contrat d'événements et règles du chat
