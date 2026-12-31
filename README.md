@@ -133,7 +133,6 @@ flowchart LR
 | Module | Responsabilité | Expose | Lit / modifie | Dépend de |
 | --- | --- | --- | --- | --- |
 
-Le détail de chaque événement (émetteur, payload, validation, destinataires, cas d'erreur) est dans [`docs/EVENTS.md`](docs/EVENTS.md).
 
 ## Tests
 
