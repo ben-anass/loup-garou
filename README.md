@@ -134,8 +134,6 @@ flowchart LR
 | --- | --- | --- | --- | --- |
 | `rooms.js` | créer, rejoindre, reprendre une ville ; hôte | `RoomStore` (`create`, `join`, `resume`, `removePlayer`, `reassignHost`, `delete`), `GameError` | crée et possède les objets `room` (en mémoire) | `config` |
 | `engine.js` | règles du jeu | `assignRoles`, `validateNightAction`, `recordNightAction`, `isNightComplete`, `resolveNight`, `validateVote`, `recordVote`, `isVoteComplete`, `resolveVotes`, `checkWinner`, `forfeit` | joueurs et données de manche d'une `room` | `roles` |
-| `gameFlow.js` | ordre des phases et chronos | `startGame`, `submitNightAction`, `skipDiscussion`, `castVote`, `playerLeft`, `afterPresenceChange`, `restart` | `room.phase`, `room.timer`, journal | `engine`, `roles`, `chat`, broadcaster (injecté) |
-| `chat.js` | droits et stockage des messages | `canRead`, `writeBlocker`, `addPlayerMessage`, `addSystemMessage`, `historyFor` | `room.chat` (100 messages max par canal) | `roles` |
 | `views.js` | filtre de l'état par joueur | `roomView(room, player)` | lecture seule | `engine`, `roles`, `chat` |
 | `broadcaster.js` | envoi aux sockets | `state`, `chat`, `announce`, `privateResult`, `syncHistory`, `notice` | lecture seule | `views`, `chat` |
 | `handlers.js` | entrée réseau, validation, présence | `registerHandlers(io, store, flow, out)` | connexion des joueurs | tous les modules serveur |
