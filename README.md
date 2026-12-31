@@ -136,7 +136,6 @@ flowchart LR
 | `engine.js` | règles du jeu | `assignRoles`, `validateNightAction`, `recordNightAction`, `isNightComplete`, `resolveNight`, `validateVote`, `recordVote`, `isVoteComplete`, `resolveVotes`, `checkWinner`, `forfeit` | joueurs et données de manche d'une `room` | `roles` |
 | `views.js` | filtre de l'état par joueur | `roomView(room, player)` | lecture seule | `engine`, `roles`, `chat` |
 | `broadcaster.js` | envoi aux sockets | `state`, `chat`, `announce`, `privateResult`, `syncHistory`, `notice` | lecture seule | `views`, `chat` |
-| `public/js/api.js` | actions du joueur | `createRoom`, `joinRoom`, `resume`, `leave`, `setReady`, `updateSettings`, `startGame`, `restartGame`, `nightAction`, `skipDiscussion`, `vote`, `sendChat` | session de l'onglet | `net/socket`, `state/session` |
 | `public/js/screens/*` | affichage d'un écran | `(root, ctx) → { update(state), destroy() }` | le DOM de l'écran | `ui/*`, `api` |
 
 Le détail de chaque événement (émetteur, payload, validation, destinataires, cas d'erreur) est dans [`docs/EVENTS.md`](docs/EVENTS.md).
