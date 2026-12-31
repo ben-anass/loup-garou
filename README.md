@@ -132,7 +132,6 @@ flowchart LR
 
 | Module | Responsabilité | Expose | Lit / modifie | Dépend de |
 | --- | --- | --- | --- | --- |
-| `broadcaster.js` | envoi aux sockets | `state`, `chat`, `announce`, `privateResult`, `syncHistory`, `notice` | lecture seule | `views`, `chat` |
 | `public/js/screens/*` | affichage d'un écran | `(root, ctx) → { update(state), destroy() }` | le DOM de l'écran | `ui/*`, `api` |
 
 Le détail de chaque événement (émetteur, payload, validation, destinataires, cas d'erreur) est dans [`docs/EVENTS.md`](docs/EVENTS.md).
